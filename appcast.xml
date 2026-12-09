@@ -3,20 +3,118 @@
   <channel>
     <title>DeepSnap</title>
     <item>
-      <title>0.9.5</title>
-      <pubDate>Sun, 08 Nov 2026 19:04:09 GMT</pubDate>
-      <sparkle:version>23</sparkle:version>
-      <sparkle:shortVersionString>0.9.5</sparkle:shortVersionString>
+      <title>1.0.0</title>
+      <pubDate>Wed, 09 Dec 2026 20:45:47 GMT</pubDate>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text"><![CDATA[### Changed
+      <description sparkle:format="plain-text"><![CDATA[### Added
 
-- A thumbnail open in the editor brings the editor forward on a click or a double click.
+- Video and GIF editor (Pro): Edit on a recording’s thumbnail (E), Edit Video… in History (⌘E), or drop a movie or GIF on the Dock icon. Select a piece on the strip of frames and cut it, speed it up from ½× to 16×, blur it, or put text, arrows and frames on it; crop, rotate and flip the whole video, change the volume, add a background.
+- A GIF opens as a grid of its frames: delete, set how long they show (a slider from 0.02 to 10 s, ½× and 2×), duplicate, every second one out; speed, loop once, 3 times or for ever, ping-pong, reverse, frame rate and colours.
+- The GIF's frames work like Finder's icons: drag a band over frames, the arrows pick and show a frame (↑/↓ a row, ⇧ extends, ⌘A all), hovering a frame shows it in the preview, and the frames grow to 160 points with the slider, ⌘+ or a pinch over the grid, which takes the room there is.
+- Done saves an edited copy next to the recording and keeps your edits, so Edit Video… opens them again; Save As… writes MP4, GIF or MOV at the quality you pick, Compress for fits it to a platform, and ⌘C copies the selected piece.
+- Auto zoom in the video editor (Pro): DeepSnap notes where you clicked while recording, and the editor zooms in on those moments — clicks close together in time and on the screen make one zoom, a few seconds at most. Press Z to add a zoom at the playhead; drag its edges on the strip, pick its strength (1.25× to 3×), whether it follows the click, the pointer or stays put, and how smoothly it comes in. The note stays on your Mac, with the recording in History.
+- Choose where a zoom looks: with the Zoom tool, pause and drag its green frame on the picture (or click the picture to add a zoom there). The recording’s clicks show as dots on the strip and the picture: pick one — on the strip or the picture — and Zoom on this click (Z) gives it a zoom of its own; ⌫ deletes it. How to zoom, with a drawing, is in the Zoom panel, and the zooms are listed with the other edits.
+- Captions in the video editor (Pro): the speech in a recording is recognized on this Mac — nothing is uploaded — and becomes captions you can fix, retime, split (⏎) and delete. Pick their size, look (bar, outline, plain) and place; burn them into the video and/or save a .srt next to it, timed to the edited result.
+- Captions in Russian, Ukrainian and every language the Mac's dictation knows. The language menu lists your languages first; the rest are under More languages. One- and two-word scraps join the phrase next to them, and each caption starts with a capital letter. While the video plays, the phrase being said is highlighted in the list.
+- Captions show in the Edits list as one row (its ✕ removes them all) and next to the time: “6 captions · English · recognized on this Mac”. With the Captions tool, a Voice row under the strip shows how loud the recording is, to retime a phrase by eye.
+- Captions of long recordings (a webinar, a call): the panel says about how long it takes on this Mac; before macOS 26 a recording is heard a minute at a time, with real progress, and a minute that fails loses only itself.
+- Help has a Captions section (how to transcribe, fix, retime and style them, the languages), with a picture in every language; K for Captions is in the editor's keys, and Auto zoom explains the recording card's buttons.
+- Blur in the video editor (B), in steps: choose what to hide — Face, Object, Text or Area — pick it on the paused frame, then Start (↩). Face: click a face and that person is hidden in an oval in every scene they are in, as one blur, everyone else left as they are; Object: box something that moves; Text: click a line or box the words, and exactly those words are followed as the page scrolls; Area: a box that stays put. Faces are looked for on your Mac; nothing is saved or logged. E-mails, tokens and card numbers in a video are not found by themselves for now.
+- Where a followed blur is not found, the box goes on where it was going and the place turns orange on its bar; Done warns until you look (Show, Looks Right, Not Here). Off on a frame? Drag the box there — a ◆ marks the fix, ⌫ removes a picked ◆. Hide This Text Everywhere finds the same words elsewhere in the video.
+- Blurs can be ovals or boxes, and Invert hides everything but the box. Look shows Pixelate, Blur and Black box as small pictures of the frame, and Pixel size makes the blocks larger or smaller.
+- Click a blur on the strip or the picture: its look, pixel size, shape and where it shows are in the panel, and Delete (⌫) removes it. The eye turns a blur off and back on; hold ⌥ to see the frame without blurs. A person in several scenes is one bar on the strip, solid where they are.
+- Faces on this frame (GIF): pause, and DeepSnap finds the faces on the frame — blur each in one click.
+- Freeze frame (F): the frame under the playhead stands still for 2 seconds, in silence; drag its edge on the strip to hold it longer, ⌫ removes it.
+- Cover: open the result with a frame of the video or a screenshot from History for a moment, with a title on it that shows only there; it is also the file’s poster in Finder and chats.
+- Text in the video editor gets presets (Plain, Lower third, Callout, Title), fonts — Inter, Montserrat, Bebas Neue, JetBrains Mono and Caveat built in, then the fonts on your Mac, a plate, an outline and a shadow.
+- The video editor's Text panel in sections — Style, Typography, Plate, Outline, Shadow, Shows, Animation — with presets as little pictures, size and colour side by side, Plate, Outline and Shadow added with + and removed with −, the range's start and end as times you can type, and In / Out animation menus whose tiles play when you point at them, each with ▶ to play it on the frame. How it works is behind the ? by the title.
+- Fonts for video text in a list that shows each font in itself, with search, your recent fonts and the Mac's fonts; point at one to try it on the frame, ↑ ↓ and ↩ to pick.
+- Text size as a number (↑ ↓, ⇧ for ten) or S, M, L, XL; drag a corner of the text's box on the picture to size it.
+- Your own colours for text: + opens the colour panel and remembers the last three; Plate, Outline and Shadow each have their own colour, and the plate its opacity and corners.
+- How a text comes in plays on the paused frame as soon as you pick it, and each button shows it when you point at it. New: Rise, Zoom out, Words, Bounce, Wipe, Blur in and Highlight. Leaves: in reverse, fading or at once.
+- Text in the video editor on several lines: Return in the text field starts a new line; its lines line up left, centre or right (Typography).
+- The video editor’s tools act at once: T puts a text in the middle of the frame, ready to type; S plays the selected piece at 2×; Zoom (Z) in the range menu zooms on exactly the piece. A text, arrow or box shows from its first frame while you edit it, and the playhead moves into the selected piece when a tool draws on it. Clicking any edit — a bar, a cut, a speed, a zoom, a row in Edits — picks it, puts the playhead at its start and opens its panel.
+- Boxes resize at their corners; arrows and boxes come thin, medium or thick. Overlay rows go in time order, show six at a time and scroll to the one you add or pick. Every tool panel says how it works in a few steps, with a drawing of where each step happens, and the picture tells what a press there does. Moving a bar or a piece on the strip takes the playhead with its start.
+- The video editor's side panel is wider or narrower by dragging its edge; the Overlays rows take only the room they need.
+- Look closer at the picture in the video editor: pinch or ⌘+ over it (only in the editor), two fingers move it, ⌘0 or Fit brings it back, a double click toggles 200%.
+- Crop › Snap to the app window: the crop on the window you recorded (recordings from now on). A GIF made from a recording offers “Open the original video for more edits” when the video is beside it.
+- Help has a section on faces in the video, freeze frame, cover and text, with a picture in every language; F for Freeze frame is in the editor's keys.
+- Rotate and flip in the screenshot editor: the rotate button beside Remove Background, or ⌘[ and ⌘]. The arrows, text, steps, pixelation, crop and pictures turn with it; ⌘Z turns it back.
+- Select text straight on the picture in the editor, as in Preview: with the select tool (V), drag over lines — straight or turned — and ⌘C; a right click for Look Up and Translate; links, addresses and phones as in Live Text. What is pixelated cannot be selected. A click beside the text lets the selection go; going back to the arrow from a drawing tool leaves nothing selected, so the next drag selects text.
+- The editor goes back to the arrow when you click beside the picture with a drawing tool, or choose the tool in use again (its button or its key).
+- How it works in the screenshot editor: the ? in the toolbar shows how the tool in use works — a scheme with numbered steps — and the background, pictures beside and secrets.
+- DeepSnap Help shows schemes instead of screenshots: each section's steps are numbered, the same numbers on its picture, in every language and theme.
+- The whole screen without hunting for a bit of bare desktop: press ↩ while choosing an area (a recording, a screenshot of an area, a scrolling capture), or switch Area | Whole Screen on the card before a recording (and back). A hint at the bottom of the screen says so.
+- Show DeepSnap Menu from anywhere: ⌃⌥⌘M, or press ⌥ twice (turn it on in Settings → Shortcuts). The menu opens at the pointer when its icon is hidden in a full menu bar.
+- App Store version: after a while of use (the tenth capture saved, copied or dragged out, three days on) DeepSnap asks once per version for a rating with the system window.
+- History › Unsaved: pick several (⌘-click, ⇧-click, ⌘A, drag a box, ⇧-arrows) and Save, Copy or Discard them together; Save All saves every one. After Save — and after Move to Trash in All Captures — the next capture is picked, so ⌘S again goes on. The arrows, Esc, ⌘C and ⌫ work in History too.
+- Video and GIF editor: a bar for what you pick — a click of the recording (Zoom on This Click, Next Click), a text (font, size, colour, how it appears, Duplicate ⌘D), an arrow or a box, a zoom, a piece of speed, a freeze frame, a caption phrase (Edit Text, Split, Join with Next). Esc lets it go.
+- GIF editor: two fingers (or ⌥-drag) move the closer picture, with a map in the corner and ⌘0 to fit; drag the line above the frames to give them more room, double-click it to put it back.
+
+### Changed
+
+- Video editor: Blur has a drop icon and Captions a CC one; in a wide window the tools have their names under them. Cut in the range bar is no longer red until you point at it.
+- Pick the GIF's frames a second on the recording card, next to Record GIF.
+- In a GIF, a text, arrow or frame added with frames selected shows on those frames only; its panel says which (All frames / Selected frames). The GIF panel lists the edits too.
+- Text, arrow and frame explain themselves at the top of their panel, as the other tools do.
+- Double-click a thumbnail to open it in the editor, as in History; Space still shows it in Quick Look. A recording opens in the video editor (Quick Look without Pro); a click no longer plays it.
+- GIFs are recorded at 30 frames a second (was 15) — pick fewer in Settings › Recording, or a lower quality when you save from the editor; High keeps 30.
+
+- The card before a recording has two more buttons next to clicks and keys, off by default: Auto zoom from clicks — whether the video editor starts with zooms on the clicks (it always did) — and Save with effects: right after Stop the zooms are written into the video, ready to send without opening the editor; the card warns they can’t be edited afterwards.
+- History filters one at a time: a row in the sidebar replaces the one before, and each row counts what it shows. Filters typed together in the search (`app:` `type:`) still add up.
+- The card before a recording and the controls during it can be dragged anywhere. ⌄ folds the controls into a small pill with the time; a click on it brings them back.
+- ⌃⌥⌘M (or ⌥ twice) while recording opens a menu of the recording's own — Stop, Pause or Resume, Show recording controls — instead of stopping it.
+- A thumbnail's keys (R, P, T, ⌫, ⌘S…) work after you click it or right after the pointer moves over it — not when the pointer just rests there while you type in another app. Rotate says so in a notice with Undo, and ⌘Z on the thumbnail turns it back.
+- Shortcuts change places in two steps: keys another action has go to the one you record, and the other is left Not set, with “⇧⌘4 moved to “Window”” on its row. ⌫ while recording clears a shortcut; Restore Defaults brings them all back.
+- Trim opens the video editor with Cut.
+- The video editor’s strip works as a timeline: zoom in down to single frames (buttons, pinch, ⌘= / ⌘− / ⌘0), drag the playhead’s knob or the ruler to go through frames, drag a selection’s ends to change it and its middle to move it.
+- Done, Save As… and Compress for in the video editor save in the background: the editor closes at once, a ring round the DeepSnap menu bar icon fills, and a popover under it shows the file, its progress and the time left — by itself for a few seconds, then on a click (a right click is the menu); written files have Show in Finder and Copy, a failed one Try Again. Quitting while saving asks first.
+- The video editor writes about twice as fast: its progress no longer redraws the window at every frame.
+- Zoomed in, the strip shows the recording’s real frames, and a selection or a moved piece lies on whole frames — a drag inside one frame selects that frame; short selections show their times to a hundredth.
+- A long recording’s strip zooms down to single frames too, and a press near the end of a cut, a selection or a bar no longer moves that end; a bar too short to stretch is picked by a click.
+- Cuts, speed changes, blurs and marks can be picked on the strip, dragged to another moment, stretched by their ends, and deleted with ⌫ or Delete.
+- Pinch with two fingers or ⌘-scroll over the strip to zoom it; zoomed in, the overlay bars keep their titles in sight.
+- A tool’s panel has a way back: ‹ Edits at its top (or Esc).
+- Double-click a recording’s thumbnail to open it in the video editor; a single click still plays it.
+- A copy saved from the editor opened in History goes to History, without a thumbnail popping up.
+- Right-clicking a capture in History selects it first, so the menu acts on the one you see picked.
 
 ### Fixed
 
-- Settings, an editor or History no longer stay inactive-looking after hovering a thumbnail, clicking one or closing the last one.
-- An editor opened from a thumbnail (↩, Edit) comes forward as the active window, not behind the app you were in.]]></description>
-      <enclosure url="https://github.com/deeplabua/deepsnap-releases/releases/download/v0.9.5/DeepSnap-0.9.5.dmg" type="application/octet-stream" length="16332994" sparkle:edSignature="LmpHGXnYrt+tmutXJ+NTbtmQzpO/QoaMebFXS/33x7qIKFbHro8hnXX/JXk61Iptfe/1vd4qS4cjW3yFODYUDA=="/>
+- Video and GIF editor: the Text tool and T add a new text each time; a click on the picture only picks a text, and a click away from them puts the arrow back. In a GIF, Text in the bar under the grid puts a text on the frames selected there.
+- GIF editor: Frame rate shows the GIF's own rate, lit while kept; 30 instead of 25.
+- Setup: the last step has Open Help first beside Take First Capture.
+- GIF editor: a text on some frames no longer shows on the frame after them too; picking a text in Edits shows its frame; and a lower frame rate no longer drops a text whose frame it skips.
+- A GIF recording plays evenly: its frames keep the beat of the frame rate instead of the screen's few milliseconds early or late.
+- Video editor: a click on the picture away from a text puts it down instead of stacking a new one on it; Esc or a click on the picture, the strip or the frames gives the keys back from the text field, so Space plays.
+- Video editor: a button's tooltip shows anywhere over it, not only over the icon.
+- GIF colours: a face in the camera bubble no longer gets white and yellow spots while the page behind it moves — each colour takes its nearest in the palette, and close colours of a small patch keep their own.
+
+- Scrolling capture of a web page scrolled fast: parts of the screen the browser had not painted yet no longer repeat down the picture (a block of small chips several times over, a table’s sticky header over a row).
+- Auto-scroll moves the page a step at a time to its end — in the Mac App Store it did not move at all, then threw the page to the end at once.
+- A scrolling capture of a window with a sidebar shows the sidebar once, as if the window were as tall as the page — its foot (an account row) came again next to every stretch of the page.
+- A text's way in (Type, Pop, Fade…) plays in the video editor while the Text, Arrow or Box tool is open — it showed the text whole from its first frame.
+- Type's Reverse takes the letters away one by one, as smoothly as they were typed — it cut most of the text at once.
+- Captions before macOS 26 could keep only the first phrase the Mac heard; now every phrase is kept.
+- An e-mail OCR joined to the next word (“…@gmail.comYesterday”) is found and masked without it; a key's fingerprint (SHA256:…) is no longer taken for a password.
+- A caption block on the strip is picked at once — it waited half a second for a possible double-click.
+- A recording from History opened in DeepSnap from Finder (or dropped on its icon) opens with its edits.
+- With a Ukrainian, Russian or other non-Latin keyboard layout on, the editor’s tool keys (V, A, B…) and ⌘Z, ⌘C, ⌘D work again, and so do the keys of pinned screenshots, thumbnails and the video editor.
+- Settings › Shortcuts no longer jumps when a shortcut starts listening or changes.
+- A shortcut recorded with a Ukrainian, Russian or other non-Latin keyboard layout on shows its key in Latin (⌃⌥⌘H, not ⌃⌥⌘Р), as macOS does, in Settings and in the menu.
+- App Store: Start Free Trial no longer freezes DeepSnap («Not Responding»): the App Store’s sheet comes up and Pro turns on when the purchase goes through.
+- Can’t see the DeepSnap icon in a full menu bar? Open DeepSnap again (Finder, Launchpad, Spotlight) and Settings appears.
+- Screen Recording still off after reinstalling: the setup says to remove DeepSnap from the list with − and add it again.
+- The microphone was left out of an edited recording that had the Mac’s sound too: both are kept now.
+- An edited video keeps the recording’s colours: each Done made it a little lighter.
+- In the video editor a blur, text or arrow follows the mouse at once while you draw, move or resize it, instead of catching up later.
+- A blur on a piece shows from the piece’s very first frame, also right after clicking its bar.
+- The pointer shows what a press does over the frame: a hand to move a box, a resize pointer on its corners, a crosshair to draw.
+- A blur box stays inside the frame, so its corners can always be reached.
+- The overlay bars keep their own room under the strip and scroll, so adding marks no longer shrinks the video.]]></description>
+      <enclosure url="https://github.com/deeplabua/deepsnap-releases/releases/download/v1.0.0/DeepSnap-1.0.0.dmg" type="application/octet-stream" length="17215361" sparkle:edSignature="sosYp0FDj5MAxmipVLozPSJzOYbrGarplT+pe556G2ZO7VKnVZfnnytVcBz1rQ3jnVZQAxJHqV6Vl7hGU3rcCg=="/>
     </item>
   </channel>
 </rss>
