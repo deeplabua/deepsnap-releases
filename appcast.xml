@@ -3,19 +3,19 @@
   <channel>
     <title>DeepSnap</title>
     <item>
-      <title>1.1.0</title>
-      <pubDate>Mon, 14 Dec 2026 16:41:39 GMT</pubDate>
-      <sparkle:version>27</sparkle:version>
-      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <title>1.1.1</title>
+      <pubDate>Mon, 14 Dec 2026 19:23:57 GMT</pubDate>
+      <sparkle:version>28</sparkle:version>
+      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text"><![CDATA[### Added
+      <description sparkle:format="plain-text"><![CDATA[### Security
 
-- Agents (Beta): type /s and a message in Claude Code, and the captures on screen go with it, with the found secrets hidden on your Mac first. /sc sends and closes them, /ss saves them too, /st and /stc send only the text. With no captures on screen a command alone collects: take as many as you need, and they go with your next message. A thumbnail says Sent; click it to see the very picture Claude Code got. Off until you turn it on in Settings › Agents.
+- Secrets on wide and dense captures, such as a few lines of a wide terminal, could be missed and left in the clear: text recognition skipped whole lines. Every capture is now read twice, in two ways, and what either finds is hidden, for Claude Code, on saving and in the editor. No detector finds everything: look at a capture before you send it.
 
-### Changed
+### Removed
 
-- Buy Plus, Buy Pro and Upgrade to Pro open the purchase through deeplab.tools, so the checkout keeps working when the payment provider changes.]]></description>
-      <enclosure url="https://github.com/deeplabua/deepsnap-releases/releases/download/v1.1.0/DeepSnap-1.1.0.dmg" type="application/octet-stream" length="17959043" sparkle:edSignature="WiJXtvVDrRXxgcGTezAQ5mQglR357fUlVErY2peeiETSBQ+vigl7gTC1x0a70bPcwXKfa7A+W7Bh9LKjlrViCQ=="/>
+- /st and /stc: the recognized text came with mistakes nobody could see. /s sends the picture. If you had added the commands to Claude Code, the update takes these two out.]]></description>
+      <enclosure url="https://github.com/deeplabua/deepsnap-releases/releases/download/v1.1.1/DeepSnap-1.1.1.dmg" type="application/octet-stream" length="18136729" sparkle:edSignature="l2Fe72dkQnKrX3VSE0lIRZay8xMUwlQPT8E5wo3Ke4af7AcP3Vx0bNoyoQ8DpMzsuJt/MKPcZXdLhkZtMmJ8Dg=="/>
     </item>
   </channel>
 </rss>
