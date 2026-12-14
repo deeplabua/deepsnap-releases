@@ -3,19 +3,17 @@
   <channel>
     <title>DeepSnap</title>
     <item>
-      <title>1.1.1</title>
-      <pubDate>Mon, 14 Dec 2026 19:23:57 GMT</pubDate>
-      <sparkle:version>28</sparkle:version>
-      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+      <title>1.1.2</title>
+      <pubDate>Mon, 14 Dec 2026 20:10:44 GMT</pubDate>
+      <sparkle:version>29</sparkle:version>
+      <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description sparkle:format="plain-text"><![CDATA[### Security
 
-- Secrets on wide and dense captures, such as a few lines of a wide terminal, could be missed and left in the clear: text recognition skipped whole lines. Every capture is now read twice, in two ways, and what either finds is hidden, for Claude Code, on saving and in the editor. No detector finds everything: look at a capture before you send it.
-
-### Removed
-
-- /st and /stc: the recognized text came with mistakes nobody could see. /s sends the picture. If you had added the commands to Claude Code, the update takes these two out.]]></description>
-      <enclosure url="https://github.com/deeplabua/deepsnap-releases/releases/download/v1.1.1/DeepSnap-1.1.1.dmg" type="application/octet-stream" length="18136729" sparkle:edSignature="l2Fe72dkQnKrX3VSE0lIRZay8xMUwlQPT8E5wo3Ke4af7AcP3Vx0bNoyoQ8DpMzsuJt/MKPcZXdLhkZtMmJ8Dg=="/>
+- The pixels over a found secret could leave the tops or bottoms of its letters in the clear when the lines stand close, as in a terminal: in a capture sent to Claude Code, in the editor and in captures hidden as they are saved. The frame now covers the whole secret with room to spare, even if it touches the next line.
+- Secrets in small text, as on a display that is not Retina, are looked for at twice the size: some keys were not recognized.
+- If you used Agents in 1.1.0 or 1.1.1, open the captures you sent and check them.]]></description>
+      <enclosure url="https://github.com/deeplabua/deepsnap-releases/releases/download/v1.1.2/DeepSnap-1.1.2.dmg" type="application/octet-stream" length="18140562" sparkle:edSignature="jITEX0bT3aWtwEtIHRowxGPGHuSGEBZ9rdlsmOpiCQVd0PeGSEGios8gECTjbvsGwLcKbjfOH4rt80AU5N9oAg=="/>
     </item>
   </channel>
 </rss>
